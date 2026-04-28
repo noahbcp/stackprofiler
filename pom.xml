@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0   http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+
+	<parent>
+		<groupId>org.scijava</groupId>
+		<artifactId>pom-scijava</artifactId>
+		<version>44.0.0</version>
+	</parent>
+
+	<groupId>net.noahbcp</groupId>
+	<artifactId>stackprofile</artifactId>
+	<version>1.0.0-SNAPSHOT</version>
+
+	<name>StackProfile</name>
+	<description>Multi-color line profile plot plugin for ImageJ2/Fiji. Replicates the Multi-color line profile plot macro behavior.</description>
+	<url>https://imagej.net/stackprofile</url>
+	<inceptionYear>2026</inceptionYear>
+	<organization>
+		<name>noahbcp</name>
+		<url>https://github.com/noahbcp</url>
+	</organization>
+	<licenses>
+		<license>
+			<name>Simplified BSD License</name>
+			<distribution>repo</distribution>
+		</license>
+	</licenses>
+
+	<developers>
+		<!-- See https://imagej.net/Team -->
+		<developer>
+			<id>noahbcp</id>
+			<name>Noah Piper</name>
+			<url>https://imagej.net/User:noahbcp</url>
+			<roles>
+				<role>founder</role>
+				<role>lead</role>
+				<role>developer</role>
+				<role>debugger</role>
+				<role>reviewer</role>
+				<role>support</role>
+				<role>maintainer</role>
+			</roles>
+		</developer>
+	</developers>
+
+	<contributors>
+		<contributor>
+			<name>None</name>
+		</contributor>
+	</contributors>
+
+	<mailingLists>
+		<mailingList>
+			<name>ImageJ Forum</name>
+			<archive>http://forum.imagej.net/</archive>
+		</mailingList>
+	</mailingLists>
+
+	<scm>
+		<connection>scm:git:git://github.com/noahbcp/stackprofile</connection>
+		<developerConnection>scm:git:git@github.com:noahbcp/stackprofile</developerConnection>
+		<tag>HEAD</tag>
+		<url>https://github.com/noahbcp/stackprofile</url>
+	</scm>
+	<issueManagement>
+		<system>GitHub Issues</system>
+		<url>https://github.com/noahbcp/stackprofile/issues</url>
+	</issueManagement>
+	<ciManagement>
+		<system>None</system>
+	</ciManagement>
+
+	<properties>
+		<package-name>net.noahbcp.stackprofile_</package-name>
+		<main-class>net.noahbcp.stackprofile_.StackProfile_</main-class>
+		<license.licenseName>bsd_2</license.licenseName>
+		<license.copyrightOwners>noahbcp</license.copyrightOwners>
+	</properties>
+
+	<repositories>
+		<repository>
+			<id>imagej.public</id>
+			<url>https://maven.imagej.net/content/groups/public</url>
+		</repository>
+	</repositories>
+
+	<dependencies>
+		<dependency>
+			<groupId>net.imagej</groupId>
+			<artifactId>imagej</artifactId>
+		</dependency>
+		<dependency>
+			<groupId>net.imagej</groupId>
+			<artifactId>imagej-legacy</artifactId>
+			<version>0.20.1</version>
+		</dependency>
+	</dependencies>
+</project>
